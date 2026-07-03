@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma de Tienda Virtual y Reservaciones",
+  "description": "Una plataforma interactiva para reservar en hoteles y locales, comprar o vender artículos, registrar negocios propios, calificar servicios y chatear directamente con vendedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
